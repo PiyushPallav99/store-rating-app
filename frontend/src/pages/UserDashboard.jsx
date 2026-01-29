@@ -1,0 +1,1 @@
+export default ()=> <h2>User Dashboard - Rate Stores</h2>

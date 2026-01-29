@@ -1,0 +1,8 @@
+
+{
+  "name": "store-rating-frontend",
+  "dependencies": {
+    "react": "^18.2.0",
+    "axios": "^1.6.0"
+  }
+}

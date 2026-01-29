@@ -1,0 +1,1 @@
+export default ()=> <h2>Store Owner Dashboard</h2>
